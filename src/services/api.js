@@ -1,7 +1,10 @@
 import axios from 'axios';
 
+const DEFAULT_API_URL = 'https://blog.kata.academy/api';
+
 const axiosInstance = axios.create({
-  baseURL: 'https://blog.kata.academy/api',
+  baseURL:
+    import.meta.env.VITE_BLOG_API_URL?.replace(/\/$/, '') ?? DEFAULT_API_URL,
 });
 
 axiosInstance.interceptors.request.use(

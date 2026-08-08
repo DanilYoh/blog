@@ -61,11 +61,16 @@ const Article = ({
 
   const renderTags = tagList
     .filter((tag) => tag)
-    .map((tag) =>
+    .map((tag, index) =>
       showBody ? (
-        <span className={classes.tag}>{tag}</span>
+        <span key={`${tag}-${index}`} className={classes.tag}>{tag}</span>
       ) : (
-        <span className={cn(classes.tag, classes['tag--preview'])}>{tag}</span>
+        <span
+          key={`${tag}-${index}`}
+          className={cn(classes.tag, classes['tag--preview'])}
+        >
+          {tag}
+        </span>
       )
     );
 
