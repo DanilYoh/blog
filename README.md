@@ -11,7 +11,7 @@ A complete article-publishing frontend with authentication, protected routes and
 - Create, edit and delete flows with tag management.
 - Favorite/unfavorite interactions and optimistic entity updates.
 - Redux Toolkit entity state, reusable API layer and guarded routes.
-- Configurable backend URL and automated GitHub quality checks.
+- Configurable backend URL, Vitest reducer tests and automated GitHub quality checks.
 
 ## Stack
 
@@ -33,6 +33,7 @@ The public Kata Blog API is used by default. Override `VITE_BLOG_API_URL` to tar
 
 ```bash
 npm run lint
+npm run test
 npm run build
 npm run check
 ```
