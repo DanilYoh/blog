@@ -1,6 +1,6 @@
 /* eslint-disable no-param-reassign */
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
-import api from '../services/userEndpionts';
+import api from '../services/userEndpoints';
 
 const asyncThunkCreator = (name, request) =>
   createAsyncThunk(name, async (param, { rejectWithValue }) => {
